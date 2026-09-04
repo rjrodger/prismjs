@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "chai": "^4.2.0",
-    "danger": "^10.5.0",
+    "danger": "^13.0.8",
     "del": "^4.1.1",
     "docdash": "^1.2.0",
     "gulp": "^4.0.2",
